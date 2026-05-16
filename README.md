@@ -1,0 +1,2 @@
+# 02_PLANEACION_4CUARTO_21_Validacion_documentos
+Guía de refuerzo 21
